@@ -11,7 +11,7 @@
 
 <br>
 
-I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 2027) who builds the plumbing behind intelligent systems: pipelines that move and shape data, and the infrastructure that lets models run where the data lives. This summer I worked on LLM-guided distributed training at the **University of Tartu**, and the work became a paper at EWSN 2026.
+I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 2027) who builds the plumbing behind intelligent systems: pipelines that move and shape data, and the infrastructure that lets models run where the data lives. This summer I joined a research team at the **University of Tartu** working on LLM-guided distributed training, which became a paper at EWSN 2026.
 
 **Open to** AI Engineer, Data Engineer and Python backend roles, in Mexico or remote.
 
@@ -25,6 +25,8 @@ I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 
 
 An LLM acts as the coordinator of federated learning on resource-constrained hardware, adapting training to each device. Built and evaluated on a testbed of one NVIDIA Jetson and ten Raspberry Pi clients, in the Distributed and Pervasive Systems Group led by Dr. Huber Flores.
 
+My part: the related-work and state-of-the-art review, the paper's figures, and proposing research ideas.
+
 ---
 
 ### Selected work
@@ -32,7 +34,7 @@ An LLM acts as the coordinator of federated learning on resource-constrained har
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/DiegoSR01/TAD-HerramientaExtraccion">Smart Web Scraper</a></h4>
+      <h4><a href="https://github.com/DiegoSR01/TAD-HerramientaExtraccion">Smart Web Scraper</a> <sub><i>team project, 2026</i></sub></h4>
       <sub>PYTHON · SELENIUM · PANDAS · SQLITE</sub>
       <p>Paste a URL, get clean data. Detects records and fields on its own, follows pagination, switches between static HTML, headless Chrome and JSON APIs, and exports to CSV, Excel, JSON and SQLite.</p>
     </td>
@@ -46,12 +48,12 @@ An LLM acts as the coordinator of federated learning on resource-constrained har
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DiegoSR01/Proyecto_Innovatec_web">FestiSpot</a></h4>
       <sub>LARAVEL · MYSQL · FLUTTER</sub>
-      <p>Event discovery platform: a REST API and admin dashboard on a normalized MySQL schema, synced with a <a href="https://github.com/DiegoSR01/Proyecto-Innovatec">Flutter app</a>. Regional finalist at Innovatec 2025.</p>
+      <p>Event discovery platform: a REST API and admin dashboard on a normalized MySQL schema, synced with a <a href="https://github.com/DiegoSR01/Proyecto-Innovatec">Flutter app</a>. Won the local stage of Innovatec 2025 and went on to the regional stage.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>INEGI Demographic Pipeline <sub><i>publishing soon</i></sub></h4>
-      <sub>PYTHON · MONGODB · ELT</sub>
-      <p>Ingests and models 100,000+ official INEGI demographic records into MongoDB, with indexed aggregation pipelines for analysis.</p>
+      <h4>How I build</h4>
+      <sub>CLAUDE CODE · CODEX · ANTIGRAVITY · LOVABLE</sub>
+      <p>I work AI-native: coding agents for implementation, refactors and tests, with me owning the design and the review. Lovable for fast no-code prototypes before committing to a real build.</p>
     </td>
   </tr>
 </table>
@@ -66,6 +68,7 @@ An LLM acts as the coordinator of federated learning on resource-constrained har
 | **Data** | PostgreSQL · MySQL · Oracle · MongoDB · Neo4j · Pandas · NumPy |
 | **AI** | LLMs · RAG · embeddings · federated learning |
 | **Platform** | Docker · Linux · Git · Azure DevOps · REST APIs |
+| **AI dev tools** | Claude Code · Codex · Antigravity · Lovable |
 
 ---
 
@@ -73,7 +76,7 @@ An LLM acts as the coordinator of federated learning on resource-constrained har
 
 **1st place, Hackatec** — April 2025, out of 9 teams
 
-**Regional finalist, Innovatec** — 2025, with FestiSpot
+**1st place, Innovatec local stage** — 2025, with FestiSpot; competed at the regional stage
 
 **Research stay, XXIX Programa Delfín** — University of Tartu, Estonia, 2026
 
