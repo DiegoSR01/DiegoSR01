@@ -19,8 +19,8 @@ I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 
 
 ### Research
 
-> **EdgeLLM: Towards LLM-Guided Adaptive Distributed Training at the Edge**
-> Kuchida, **Salazar**, Yin, Flores · *EMERGE Workshop @ EWSN 2026*
+> **EdgeLLM: Towards LLM-Guided Adaptive Distributed Training at the Edge**<br>
+> Kuchida, **Salazar**, Yin, Flores · *EMERGE Workshop @ EWSN 2026*<br>
 > [Paper (PDF)](https://ewsn.org/file-repository/ewsn2026/emerge26-final3.pdf)
 
 An LLM acts as the coordinator of federated learning on resource-constrained hardware, adapting training to each device. Built and evaluated on a testbed of one NVIDIA Jetson and ten Raspberry Pi clients, in the Distributed and Pervasive Systems Group led by Dr. Huber Flores.
@@ -60,7 +60,7 @@ An LLM acts as the coordinator of federated learning on resource-constrained har
 
 ### Toolbox
 
-| | |
+| Area | Stack |
 |:--|:--|
 | **Languages** | Python · SQL · Java · Bash |
 | **Data** | PostgreSQL · MySQL · Oracle · MongoDB · Neo4j · Pandas · NumPy |
