@@ -11,9 +11,9 @@
 
 <br>
 
-I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 2027) who builds the plumbing behind intelligent systems: pipelines that move and shape data, and the infrastructure that lets models run where the data lives. This summer I joined a research team at the **University of Tartu** working on LLM-guided distributed training, which became a paper at EWSN 2026.
+Computer Systems Engineering student at **TecNM Toluca**, specializing in Data Engineering (graduating June 2027). In summer 2026 I did a research stay at the **University of Tartu** that ended in a co-authored paper at **EWSN 2026**. I also won **Hackatec 2025**.
 
-**Open to** AI Engineer, Data Engineer and Python backend roles, in Mexico or remote.
+**Looking for** AI Engineer and Data Engineer roles or internships from January 2027, in Mexico or remote.
 
 ---
 
@@ -23,9 +23,9 @@ I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 
 > Kuchida, **Salazar**, Yin, Flores · *EMERGE Workshop @ EWSN 2026*<br>
 > [Paper (PDF)](https://ewsn.org/file-repository/ewsn2026/emerge26-final3.pdf)
 
-An LLM acts as the coordinator of federated learning on resource-constrained hardware, adapting training to each device. Built and evaluated on a testbed of one NVIDIA Jetson and ten Raspberry Pi clients, in the Distributed and Pervasive Systems Group led by Dr. Huber Flores.
+An LLM runs federated learning: each round it chooses which edge devices train and how their updates are combined. Tested on an NVIDIA Jetson Orin Nano and 10 Raspberry Pi, in Dr. Huber Flores' Distributed and Pervasive Systems Group.
 
-My part: the related-work and state-of-the-art review, the paper's figures, and proposing research ideas.
+**My part:** I wrote the related-work section, surveyed the state of the art on federated learning and LLMs at the edge, drew the paper's figures and pitched ideas to the team.
 
 ---
 
@@ -36,24 +36,24 @@ My part: the related-work and state-of-the-art review, the paper's figures, and 
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DiegoSR01/TAD-HerramientaExtraccion">Smart Web Scraper</a> <sub><i>team project, 2026</i></sub></h4>
       <sub>PYTHON · SELENIUM · PANDAS · SQLITE</sub>
-      <p>Paste a URL, get clean data. Detects records and fields on its own, follows pagination, switches between static HTML, headless Chrome and JSON APIs, and exports to CSV, Excel, JSON and SQLite.</p>
+      <p>Give it a URL and it works out how to read the site: static HTML, a headless browser or the site's own JSON API. It follows pagination and delivers clean tables in CSV, Excel, JSON or SQLite.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DiegoSR01/RumboAI">RumboAI</a> <sub><i>in design</i></sub></h4>
       <sub>POSTGIS · PGVECTOR · RAG</sub>
-      <p>A place recommender that ranks by distance <i>and</i> meaning: exact geospatial filters, semantic search over reviews, and a grounded LLM explanation of why each place fits you.</p>
+      <p>A place recommender that ranks by distance and by what reviews actually say: PostGIS for location, pgvector for semantic search, and an LLM that explains each pick using only those reviews.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DiegoSR01/Proyecto_Innovatec_web">FestiSpot</a></h4>
       <sub>LARAVEL · MYSQL · FLUTTER</sub>
-      <p>Event discovery platform: a REST API and admin dashboard on a normalized MySQL schema, synced with a <a href="https://github.com/DiegoSR01/Proyecto-Innovatec">Flutter app</a>. Won the local stage of Innovatec 2025 and went on to the regional stage.</p>
+      <p>Event discovery platform: one Laravel REST API and MySQL database feed both the web dashboard and the <a href="https://github.com/DiegoSR01/Proyecto-Innovatec">Flutter app</a>. 2nd place at the Innovatec 2025 local stage, which sent it to the regional stage.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>How I build</h4>
-      <sub>CLAUDE CODE · CODEX · ANTIGRAVITY · LOVABLE</sub>
-      <p>I work AI-native: coding agents for implementation, refactors and tests, with me owning the design and the review. Lovable for fast no-code prototypes before committing to a real build.</p>
+      <h4>Innovatec regional event <sub><i>tech team, 2025</i></sub></h4>
+      <sub>MYSQL · WEB OPS</sub>
+      <p>Volunteered on the tech team of TecNM's regional Innovatec event. Kept the registration platform running for 2,000+ applicants and fixed the slow queries behind submission timeouts.</p>
     </td>
   </tr>
 </table>
@@ -76,7 +76,7 @@ My part: the related-work and state-of-the-art review, the paper's figures, and 
 
 **1st place, Hackatec** — April 2025, out of 9 teams
 
-**1st place, Innovatec local stage** — 2025, with FestiSpot; competed at the regional stage
+**2nd place, Innovatec 2025 local stage** — with FestiSpot; advanced to the regional stage
 
 **Research stay, XXIX Programa Delfín** — University of Tartu, Estonia, 2026
 
