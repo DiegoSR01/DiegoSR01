@@ -1,32 +1,82 @@
-# Hi, I'm Diego Salazar Reyes 👋
+<p align="center">
+  <img src="./assets/header.svg" alt="Diego Salazar Reyes — AI & Data Engineer" width="100%">
+</p>
 
-**AI & Data Engineer** · Computer Systems Engineering student at TecNM Toluca, Mexico (graduating Jun 2027)
+<p align="center">
+  <a href="https://www.linkedin.com/in/diego-salazar-reyes/">LinkedIn</a> ·
+  <a href="https://ewsn.org/file-repository/ewsn2026/emerge26-final3.pdf">EdgeLLM paper</a> ·
+  <a href="#selected-work">Selected work</a> ·
+  <a href="#toolbox">Toolbox</a>
+</p>
 
-I build data and LLM systems that work in production, even at the edge.
+<br>
 
-- 🔬 **Research:** Summer 2026 research intern at the University of Tartu (Distributed and Pervasive Systems Group). Co-author of [*EdgeLLM: Towards LLM-Guided Adaptive Distributed Training at the Edge*](https://ewsn.org/file-repository/ewsn2026/emerge26-final3.pdf), EMERGE Workshop @ EWSN 2026: LLM-guided federated learning on a Jetson + 10 Raspberry Pi testbed.
-- 🛠️ **Data engineering:** ELT pipelines, data modeling and query tuning; loaded and analyzed 100,000+ INEGI demographic records in MongoDB.
-- 🤖 **Next up:** a RAG + text-to-SQL assistant over Mexican open data (INEGI).
-- 💼 **Open to:** AI Engineer, Data Engineer and Python backend roles in Mexico or remote.
+I'm a Computer Systems Engineering student at **TecNM Toluca** (graduating June 2027) who builds the plumbing behind intelligent systems: pipelines that move and shape data, and the infrastructure that lets models run where the data lives. This summer I worked on LLM-guided distributed training at the **University of Tartu**, and the work became a paper at EWSN 2026.
 
-## Projects
+**Open to** AI Engineer, Data Engineer and Python backend roles, in Mexico or remote.
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Smart Web Scraper](https://github.com/DiegoSR01/TAD-HerramientaExtraccion) | Configurable extraction tool that exports clean data to CSV, Excel, JSON and SQLite | Python, Requests, BeautifulSoup, Selenium, Pandas |
-| [RumboAI](https://github.com/DiegoSR01/RumboAI) | Design of a hybrid place recommender: geospatial search + semantic search + RAG explanations | PostgreSQL/PostGIS, pgvector, LLMs |
-| [FestiSpot](https://github.com/DiegoSR01/Proyecto_Innovatec_web) | Event platform: Laravel REST backend and web admin synced with a Flutter app. Innovatec 2025 regional finalist | Laravel, MySQL, Flutter |
+---
 
-## Tech
+### Research
 
-- **Languages:** Python · SQL · Java · Bash
-- **Data:** PostgreSQL · MySQL · Oracle · MongoDB · Neo4j · Pandas · NumPy
-- **AI:** LLMs · RAG · embeddings · federated learning
-- **Infra:** Docker · Linux · Git · Azure DevOps · REST APIs
+> **EdgeLLM: Towards LLM-Guided Adaptive Distributed Training at the Edge**
+> Kuchida, **Salazar**, Yin, Flores · *EMERGE Workshop @ EWSN 2026*
+> [Paper (PDF)](https://ewsn.org/file-repository/ewsn2026/emerge26-final3.pdf)
 
-## Highlights
+An LLM acts as the coordinator of federated learning on resource-constrained hardware, adapting training to each device. Built and evaluated on a testbed of one NVIDIA Jetson and ten Raspberry Pi clients, in the Distributed and Pervasive Systems Group led by Dr. Huber Flores.
 
-- 🏆 1st place, Hackatec (out of 9 teams)
-- 🚀 Regional finalist, Innovatec 2025 (FestiSpot)
+---
 
-📫 [LinkedIn](https://www.linkedin.com/in/diego-salazar-reyes/)
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DiegoSR01/TAD-HerramientaExtraccion">Smart Web Scraper</a></h4>
+      <sub>PYTHON · SELENIUM · PANDAS · SQLITE</sub>
+      <p>Paste a URL, get clean data. Detects records and fields on its own, follows pagination, switches between static HTML, headless Chrome and JSON APIs, and exports to CSV, Excel, JSON and SQLite.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DiegoSR01/RumboAI">RumboAI</a> <sub><i>in design</i></sub></h4>
+      <sub>POSTGIS · PGVECTOR · RAG</sub>
+      <p>A place recommender that ranks by distance <i>and</i> meaning: exact geospatial filters, semantic search over reviews, and a grounded LLM explanation of why each place fits you.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DiegoSR01/Proyecto_Innovatec_web">FestiSpot</a></h4>
+      <sub>LARAVEL · MYSQL · FLUTTER</sub>
+      <p>Event discovery platform: a REST API and admin dashboard on a normalized MySQL schema, synced with a <a href="https://github.com/DiegoSR01/Proyecto-Innovatec">Flutter app</a>. Regional finalist at Innovatec 2025.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>INEGI Demographic Pipeline <sub><i>publishing soon</i></sub></h4>
+      <sub>PYTHON · MONGODB · ELT</sub>
+      <p>Ingests and models 100,000+ official INEGI demographic records into MongoDB, with indexed aggregation pipelines for analysis.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Toolbox
+
+| | |
+|:--|:--|
+| **Languages** | Python · SQL · Java · Bash |
+| **Data** | PostgreSQL · MySQL · Oracle · MongoDB · Neo4j · Pandas · NumPy |
+| **AI** | LLMs · RAG · embeddings · federated learning |
+| **Platform** | Docker · Linux · Git · Azure DevOps · REST APIs |
+
+---
+
+### Recognition
+
+**1st place, Hackatec** — April 2025, out of 9 teams
+
+**Regional finalist, Innovatec** — 2025, with FestiSpot
+
+**Research stay, XXIX Programa Delfín** — University of Tartu, Estonia, 2026
+
+<br>
+
+<p align="center"><sub>Toluca, México · Español (native) · English (professional)</sub></p>
